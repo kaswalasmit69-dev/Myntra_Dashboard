@@ -33,6 +33,9 @@ A heartfelt thank you to **Girish Sir** for your invaluable guidance, continuous
 
 ## 📌 Project Overview
 
+## video Link
+https://1drv.ms/v/c/068b5327b132adff/IQBxyGz31p8-Rq254FwI7TF9AfOKheLen7IGfpzBsXeAMTI?e=L26z68
+
 Welcome to the **Myntra Sales Overview Dashboard** — an interactive Business Intelligence solution built in **Power BI** to analyze e-commerce sales, brand performance, inventory distribution, and order fulfillment across Indian city tiers.
 
 ### 🎯 Core Objectives
